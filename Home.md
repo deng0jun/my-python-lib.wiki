@@ -8,21 +8,18 @@ Welcome to the my-python-lib wiki!
 
 ## Overview
 * [Architecture](https://www.github.com/wiki/Overview)
-* [Deployment Topology](https://www.github.com/wiki/Deployment-Topology)
-* [Office Add‐in](https://www.github.com/wiki/Office-Add%E2%80%90in-Manifest)
-* [How to publish Office](https://www.github.com/wiki/)
+* [Deployment Topology](https://www.github.com/wiki/Deployment-Topology) 
+* [How to publish APP](https://www.github.com/wiki/)
 
 ## Marketing
 * [Licensing Model](https://www.github.com/wiki/Licensing-Model)
-* [Promoting Way](https://www.github.com/wiki/How-to-promote-our-product)
-* [Marketing Materials](https://www.github.com/wiki/Marketing-Materials)
-* [Potential Customers](https://www.github.com/wiki/Potential-Customers)
-* [SNS Accounts](https://www.github.com/wiki/SNS-Accounts)
+* [Promoting Way](https://www.github.com/wiki/How-to-promote-our-product) 
+* [Potential Customers](https://www.github.com/wiki/Potential-Customers) 
 * [Collect target email addresses](https://www.github.com/wiki/%5BSOP%5D-How-to-collect-target-email-address)
 
 ## Future
 * [Overall Planning](https://www.github.com/wiki/Overall-Planning)
-* [Research & Ideas for Office](https://www.github.com/wiki/Research-&-Ideas-for-Office-Add‐in)
+* [Research & Ideas](https://www.github.com/wiki/Research-&-Ideas-for-Office-Add‐in)
 
 ## Dev&Ops
 * [Production](https://www.github.com/email-inspector/wiki/Production-Env)
