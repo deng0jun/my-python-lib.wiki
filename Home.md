@@ -16,7 +16,7 @@ Welcome to the my-python-lib wiki!
 * [Licensing Model](https://www.github.com/wiki/Licensing-Model)
 * [Promoting Way](https://www.github.com/wiki/How-to-promote-our-product)
 * [Marketing Materials](https://www.github.com/wiki/Marketing-Materials)
-* [Potential Customers](https://www.github.trendmicro.com/wiki/Potential-Customers)
+* [Potential Customers](https://www.github.com/wiki/Potential-Customers)
 * [SNS Accounts](https://www.github.com/wiki/SNS-Accounts)
 * [Collect target email addresses](https://www.github.com/wiki/%5BSOP%5D-How-to-collect-target-email-address)
 
@@ -28,7 +28,7 @@ Welcome to the my-python-lib wiki!
 * [Production](https://www.github.com/email-inspector/wiki/Production-Env)
   * [Configuration](https://www.github.com/email-inspector/wiki/Configuration)
   * [Certificate](https://adc.github.com/email-inspector/wiki/Certificate)
-  * AWS Related
+  * OS Related
     * [How to get instance](https://www.github.com/wiki/How-to-get-instance-metadata)
 * [How to generate necessary](https://www.github.com/wiki/How-to-generate-necessary-data)
 * [AD Images](https://www.github.com/wiki/AD-Banner-Images)
