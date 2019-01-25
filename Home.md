@@ -2,9 +2,9 @@ Welcome to the my-python-lib wiki!
 
 
 ## Quick Start
-* [How to APP](https://www.github.com/)
+* [How to install APP](https://www.github.com/)
   * [How to update APP](https://www.github.com//)
-* [How to redirect](https://www.github.com/)
+* [How to delete](https://www.github.com/)
 
 ## Overview
 * [Architecture](https://www.github.com/wiki/Overview)
@@ -14,8 +14,8 @@ Welcome to the my-python-lib wiki!
 ## Marketing
 * [Licensing Model](https://www.github.com/wiki/Licensing-Model)
 * [Promoting Way](https://www.github.com/wiki/How-to-promote-our-product) 
-* [Potential Customers](https://www.github.com/wiki/Potential-Customers) 
-* [Collect target email addresses](https://www.github.com/wiki/%5BSOP%5D-How-to-collect-target-email-address)
+* [Potential Issue](https://www.github.com/wiki/Potential-Customers) 
+* [Collect target customer](https://www.github.com/wiki/%5BSOP%5D-How-to-collect-target)
 
 ## Future
 * [Overall Planning](https://www.github.com/wiki/Overall-Planning)
@@ -29,7 +29,7 @@ Welcome to the my-python-lib wiki!
     * [How to get instance](https://www.github.com/wiki/How-to-get-instance-metadata)
 * [How to generate necessary](https://www.github.com/wiki/How-to-generate-necessary-data)
 * [AD Images](https://www.github.com/wiki/AD-Banner-Images)
-* [How to manage source code branches](https://www.github.com/Foundation-TMBud/wiki/How-to-manage-source-code-branches)
+* [How to manage source code branches](https://www.github.com/wiki/How-to-manage-source-code-branches)
 
 ## Design
 * [Design of X-Man](https://www.github.com/wiki/Design-of-User%60s-Score)
